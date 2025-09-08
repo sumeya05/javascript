@@ -1,0 +1,39 @@
+// example1
+
+function printbook(book) {
+    console.log(book)
+}
+
+printbook('hidden love')
+
+
+const printbookArrow = (book) => {
+    console.log(book)
+    
+}
+printbookArrow('javascripts')
+
+
+// example 2
+
+function food(seafood) {
+    console.log(seafood)
+}
+const foodArrow = (seafood) => {
+    console.log(seafood)
+}
+
+food('fish')
+foodArrow('crab')
+
+// example 3
+
+function games(handgames) {
+    console.log(handgames)
+
+}
+const gamesArrow = (handgames) => {
+    console.log(handgames)
+}
+games('handball')
+gamesArrow('basketball')
